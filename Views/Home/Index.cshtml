@@ -1,0 +1,66 @@
+﻿@model IEnumerable<CityWeather>
+@functions{
+    string GetBackroundColor(int? temperature)
+    {
+        if (temperature < 44)
+        {
+            return "blue-back";
+        }
+        else if (temperature >= 44 && temperature <= 74)
+        {
+            return "green-back";
+        }
+        else if (temperature >= 50 && temperature < 70)
+        {
+            return "yellow-back";
+        }
+        else if (temperature > 74)
+        {
+            return "orange-back";
+        }
+
+        return "blue-back";
+        
+    }
+
+}
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <title>Wheather</title>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="~/StyleSheet.css" />
+</head>
+<body>
+    <div class="margin-top-200 margin-left">
+        <div class="flex">
+        @foreach(CityWeather cityWeather in Model)
+        {
+
+
+                <div class="box @GetBackroundColor(cityWeather.TemperatureFarenheit)">
+                    <div class ="flex-borderless">
+                    <div class="w-50">
+                    <h2>@cityWeather.CityName</h2>
+                    <h4>@cityWeather.DateAndTime?.ToShortTimeString()</h4>
+                            <div>
+                                <a href="/weather/@cityWeather.CityUniqueCode">Details</a>
+                            </div>
+                    </div>
+                        <div class="w-50 border-left">
+                        <h1 class="margin-left">@cityWeather.TemperatureFarenheit <sup class="text-grey">&#8457</sup></h1>
+                        </div>
+                    </div>
+                </div>
+               
+
+
+
+            }
+        </div>
+
+    </div>
+</body>
+</html>

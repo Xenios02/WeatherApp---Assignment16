@@ -1,0 +1,65 @@
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\appsettings.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\WeatherApp.staticwebassets.runtime.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\WeatherApp.staticwebassets.endpoints.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\WeatherApp.exe
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\WeatherApp.deps.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\WeatherApp.runtimeconfig.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\WeatherApp.dll
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\bin\Debug\net9.0\WeatherApp.pdb
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.AssemblyInfoInputs.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.AssemblyInfo.cs
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.csproj.CoreCompileInputs.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.RazorAssemblyInfo.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.RazorAssemblyInfo.cs
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\scopedcss\bundle\WeatherApp.styles.css
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\compressed\w6tqsj6aup-gnsd5elkzt.gz
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.dll
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\refint\WeatherApp.dll
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.pdb
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\WeatherApp.genruntimeconfig.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\Section8\WeatherApp\obj\Debug\net9.0\ref\WeatherApp.dll
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\appsettings.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\WeatherApp.staticwebassets.endpoints.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\WeatherApp.staticwebassets.runtime.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\WeatherApp.exe
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\WeatherApp.deps.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\WeatherApp.runtimeconfig.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\WeatherApp.dll
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\bin\Debug\net9.0\WeatherApp.pdb
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.AssemblyInfoInputs.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.AssemblyInfo.cs
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.csproj.CoreCompileInputs.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.RazorAssemblyInfo.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.RazorAssemblyInfo.cs
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.sourcelink.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\scopedcss\bundle\WeatherApp.styles.css
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\compressed\w6tqsj6aup-gnsd5elkzt.gz
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.dll
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\refint\WeatherApp.dll
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.pdb
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\WeatherApp.genruntimeconfig.cache
+C:\Users\xenio\Documents\.Net course\aspnetcore\section9\WeatherApp - Assignment16\obj\Debug\net9.0\ref\WeatherApp.dll
